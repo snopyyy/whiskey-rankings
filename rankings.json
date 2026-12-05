@@ -799,6 +799,234 @@
         { "track_num": 16, "title": "I Come Apart", "score": "9.5" },
         { "track_num": 17, "title": "Purple Swag REMIX", "score": "10" }
       ]
+    },
+    {
+      "reviewer": "bennett",
+      "album_clean": "IGOR",
+      "artist_clean": "Tyler, The Creator",
+      "album_score": "7.5",
+      "avg_song_score": "7.7",
+      "genres": [
+        "neo-soul"
+      ],
+      "media_links": {
+        "Apple Music": "https://geo.music.apple.com/us/album/igor/1463409338",
+        "Spotify": "https://open.spotify.com/album/5zi7WsKlIiUXv09tbGLKsE",
+        "Soundcloud": "https://soundcloud.com/tylerthecreatorofficial/sets/igor-63"
+      },
+      "year": "2019",
+      "youtube_url": "https://www.youtube.com/watch?v=uC3nX0M_MUo",
+      "video_date": "2026-11-19",
+      "cover_url": "https://cdn.sonemic.net/i/600/w/47500e0f64ec50b69a3b021a8d64557f/7574908/tyler-the-creator-igor-Cover-Art.jpg",
+      "tracks": [
+        { "track_num": 1, "title": "IGOR'S THEME", "score": "6" },
+        { "track_num": 2, "title": "EARFQUAKE", "score": "9" },
+        { "track_num": 3, "title": "I THINK", "score": "6.5" },
+        { "track_num": 4, "title": "EXACTLY WHAT YOU RUN FROM YOU END UP CHASING", "score": "N/A" },
+        { "track_num": 5, "title": "RUNNING OUT OF TIME", "score": "7" },
+        { "track_num": 6, "title": "NEW MAGIC WAND", "score": "7.5" },
+        { "track_num": 7, "title": "A BOY IS A GUN*", "score": "9" },
+        { "track_num": 8, "title": "PUPPET", "score": "7" },
+        { "track_num": 9, "title": "WHAT'S GOOD", "score": "9" },
+        { "track_num": 10, "title": "GONE, GONE / THANK YOU", "score": "8.5" },
+        { "track_num": 11, "title": "I DON'T LOVE YOU ANYMORE", "score": "5" },
+        { "track_num": 12, "title": "ARE WE STILL FRIENDS?", "score": "N/A" }
+      ]
+    },
+    {
+      "reviewer": "luke",
+      "album_clean": "IGOR",
+      "artist_clean": "Tyler, The Creator",
+      "album_score": "8.5",
+      "avg_song_score": "8.4",
+      "genres": [
+        "neo-soul"
+      ],
+      "media_links": {
+        "Apple Music": "https://geo.music.apple.com/us/album/igor/1463409338",
+        "Spotify": "https://open.spotify.com/album/5zi7WsKlIiUXv09tbGLKsE",
+        "Soundcloud": "https://soundcloud.com/tylerthecreatorofficial/sets/igor-63"
+      },
+      "year": "2019",
+      "youtube_url": "https://www.youtube.com/watch?v=uC3nX0M_MUo",
+      "video_date": "2026-11-19",
+      "cover_url": "https://cdn.sonemic.net/i/600/w/47500e0f64ec50b69a3b021a8d64557f/7574908/tyler-the-creator-igor-Cover-Art.jpg",
+      "tracks": [
+        { "track_num": 1, "title": "IGOR'S THEME", "score": "7.5" },
+        { "track_num": 2, "title": "EARFQUAKE", "score": "9" },
+        { "track_num": 3, "title": "I THINK", "score": "7.5" },
+        { "track_num": 4, "title": "EXACTLY WHAT YOU RUN FROM YOU END UP CHASING", "score": "N/A" },
+        { "track_num": 5, "title": "RUNNING OUT OF TIME", "score": "8" },
+        { "track_num": 6, "title": "NEW MAGIC WAND", "score": "8" },
+        { "track_num": 7, "title": "A BOY IS A GUN*", "score": "10" },
+        { "track_num": 8, "title": "PUPPET", "score": "10" },
+        { "track_num": 9, "title": "WHAT'S GOOD", "score": "9" },
+        { "track_num": 10, "title": "GONE, GONE / THANK YOU", "score": "8.5" },
+        { "track_num": 11, "title": "I DON'T LOVE YOU ANYMORE", "score": "6.5" },
+        { "track_num": 12, "title": "ARE WE STILL FRIENDS?", "score": "8.5" }
+      ]
+    },
+    {
+      "reviewer": "bennett",
+      "album_clean": "Blonde",
+      "artist_clean": "Frank Ocean",
+      "album_score": "9",
+      "avg_song_score": "8.1",
+      "genres": [
+        "alternative r&b",
+        "art pop"
+      ],
+      "media_links": {
+        "Apple Music": "https://geo.music.apple.com/pl/album/blonde/1146195596",
+        "Spotify": "https://open.spotify.com/album/3mH6qwIy9crq0I9YQbOuDf",
+        "Soundcloud": "https://soundcloud.com/blonded/sets/blonde-159"
+      },
+      "year": "2016",
+      "youtube_url": "https://www.youtube.com/watch?v=GPBsneHoE-c",
+      "video_date": "2026-12-02",
+      "cover_url": "https://cdn.sonemic.net/i/600/w/3bc698315ea2ed723fe714b7dd1f84af/8060362/frank-ocean-blonde-Cover-Art.jpg",
+      "tracks": [
+        { "track_num": 1, "title": "Nikes", "score": "9" },
+        { "track_num": 2, "title": "Ivy", "score": "10" },
+        { "track_num": 3, "title": "Pink + White", "score": "9.5" },
+        { "track_num": 4, "title": "Be Yourself", "score": "N/A" },
+        { "track_num": 5, "title": "Solo", "score": "7.5" },
+        { "track_num": 6, "title": "Skyline To", "score": "7.75" },
+        { "track_num": 7, "title": "Self Control", "score": "9" },
+        { "track_num": 8, "title": "Good Guy", "score": "N/A" },
+        { "track_num": 9, "title": "Nights", "score": "10" },
+        { "track_num": 10, "title": "Solo (Reprise)", "score": "6" },
+        { "track_num": 11, "title": "Pretty Sweet", "score": "6" },
+        { "track_num": 12, "title": "Facebook Story", "score": "N/A" },
+        { "track_num": 13, "title": "Close To You", "score": "N/A" },
+        { "track_num": 14, "title": "White Ferrari", "score": "9.5" },
+        { "track_num": 15, "title": "Seigfried", "score": "7" },
+        { "track_num": 16, "title": "Godspeed", "score": "7" },
+        { "track_num": 17, "title": "Futura Free", "score": "N/A" }
+      ]
+    },
+    {
+      "reviewer": "luke",
+      "album_clean": "Blonde",
+      "artist_clean": "Frank Ocean",
+      "album_score": "9",
+      "avg_song_score": "8.2",
+      "genres": [
+        "alternative r&b",
+        "art pop"
+      ],
+      "media_links": {
+        "Apple Music": "https://geo.music.apple.com/pl/album/blonde/1146195596",
+        "Spotify": "https://open.spotify.com/album/3mH6qwIy9crq0I9YQbOuDf",
+        "Soundcloud": "https://soundcloud.com/blonded/sets/blonde-159"
+      },
+      "year": "2016",
+      "youtube_url": "https://www.youtube.com/watch?v=GPBsneHoE-c",
+      "video_date": "2026-12-02",
+      "cover_url": "https://cdn.sonemic.net/i/600/w/3bc698315ea2ed723fe714b7dd1f84af/8060362/frank-ocean-blonde-Cover-Art.jpg",
+      "tracks": [
+        { "track_num": 1, "title": "Nikes", "score": "7.5" },
+        { "track_num": 2, "title": "Ivy", "score": "9.5" },
+        { "track_num": 3, "title": "Pink + White", "score": "9.5" },
+        { "track_num": 4, "title": "Be Yourself", "score": "N/A" },
+        { "track_num": 5, "title": "Solo", "score": "8" },
+        { "track_num": 6, "title": "Skyline To", "score": "7.5" },
+        { "track_num": 7, "title": "Self Control", "score": "8.5" },
+        { "track_num": 8, "title": "Good Guy", "score": "N/A" },
+        { "track_num": 9, "title": "Nights", "score": "10" },
+        { "track_num": 10, "title": "Solo (Reprise)", "score": "9" },
+        { "track_num": 11, "title": "Pretty Sweet", "score": "7" },
+        { "track_num": 12, "title": "Facebook Story", "score": "N/A" },
+        { "track_num": 13, "title": "Close To You", "score": "6.5" },
+        { "track_num": 14, "title": "White Ferrari", "score": "9.5" },
+        { "track_num": 15, "title": "Seigfried", "score": "7" },
+        { "track_num": 16, "title": "Godspeed", "score": "8" },
+        { "track_num": 17, "title": "Futura Free", "score": "N/A" }
+      ]
+    },
+    {
+      "reviewer": "bennett",
+      "album_clean": "Luv is Rage 2 (Deluxe)",
+      "artist_clean": "Lil Uzi Vert",
+      "album_score": "10",
+      "avg_song_score": "9.0",
+      "genres": [
+        "pop rap",
+        "trap"
+      ],
+      "media_links": {
+        "Apple Music": "https://geo.music.apple.com/us/album/luv-is-rage-2/1274598012",
+        "Spotify": "https://open.spotify.com/album/733e1ZfktLSwj96X5rsMeE",
+        "Soundcloud": "https://soundcloud.com/liluzivert/sets/luv-is-rage-2-1"
+      },
+      "year": "2017",
+      "youtube_url": "https://www.youtube.com/watch?v=IEbb4F3oPCw",
+      "video_date": "2026-12-03",
+      "cover_url": "https://cdn.sonemic.net/i/600/w/1227abd774fc7cf0152c30c93ff42261/10136851/lil-uzi-vert-luv-is-rage-2-Cover-Art.jpg",
+      "tracks": [
+        { "track_num": 1, "title": "Two®", "score": "10" },
+        { "track_num": 2, "title": "444+222", "score": "9" },
+        { "track_num": 3, "title": "Sauce It Up", "score": "9.5" },
+        { "track_num": 4, "title": "No Sleep Leak", "score": "8" },
+        { "track_num": 5, "title": "The Way Life Goes", "score": "10" },
+        { "track_num": 6, "title": "For Real", "score": "9.25" },
+        { "track_num": 7, "title": "Feelings Mutual", "score": "8" },
+        { "track_num": 8, "title": "Neon Guts", "score": "10" },
+        { "track_num": 9, "title": "Early 20 Rager", "score": "8.5" },
+        { "track_num": 10, "title": "UnFazed", "score": "7.5" },
+        { "track_num": 11, "title": "Pretty Mami", "score": "N/A" },
+        { "track_num": 12, "title": "How To Talk", "score": "9" },
+        { "track_num": 13, "title": "X", "score": "9.5" },
+        { "track_num": 14, "title": "Malfunction", "score": "6" },
+        { "track_num": 15, "title": "Dark Queen", "score": "10" },
+        { "track_num": 16, "title": "XO Tour Llif3", "score": "10" },
+        { "track_num": 17, "title": "Skir Skirr", "score": "8.5" },
+        { "track_num": 18, "title": "Loaded", "score": "8" },
+        { "track_num": 19, "title": "Diamonds All on My Wrist", "score": "8.5" },
+        { "track_num": 20, "title": "20 Min", "score": "10" }
+      ]
+    },
+    {
+      "reviewer": "luke",
+      "album_clean": "Luv is Rage 2 (Deluxe)",
+      "artist_clean": "Lil Uzi Vert",
+      "album_score": "10",
+      "avg_song_score": "8.6",
+      "genres": [
+        "pop rap",
+        "trap"
+      ],
+      "media_links": {
+        "Apple Music": "https://geo.music.apple.com/us/album/luv-is-rage-2/1274598012",
+        "Spotify": "https://open.spotify.com/album/733e1ZfktLSwj96X5rsMeE",
+        "Soundcloud": "https://soundcloud.com/liluzivert/sets/luv-is-rage-2-1"
+      },
+      "year": "2017",
+      "youtube_url": "https://www.youtube.com/watch?v=IEbb4F3oPCw",
+      "video_date": "2026-12-03",
+      "cover_url": "https://cdn.sonemic.net/i/600/w/1227abd774fc7cf0152c30c93ff42261/10136851/lil-uzi-vert-luv-is-rage-2-Cover-Art.jpg",
+      "tracks": [
+        { "track_num": 1, "title": "Two®", "score": "10" },
+        { "track_num": 2, "title": "444+222", "score": "9" },
+        { "track_num": 3, "title": "Sauce It Up", "score": "9" },
+        { "track_num": 4, "title": "No Sleep Leak", "score": "7" },
+        { "track_num": 5, "title": "The Way Life Goes", "score": "10" },
+        { "track_num": 6, "title": "For Real", "score": "8.5" },
+        { "track_num": 7, "title": "Feelings Mutual", "score": "8.5" },
+        { "track_num": 8, "title": "Neon Guts", "score": "10" },
+        { "track_num": 9, "title": "Early 20 Rager", "score": "8" },
+        { "track_num": 10, "title": "UnFazed", "score": "7.5" },
+        { "track_num": 11, "title": "Pretty Mami", "score": "N/A" },
+        { "track_num": 12, "title": "How To Talk", "score": "7.5" },
+        { "track_num": 13, "title": "X", "score": "9" },
+        { "track_num": 14, "title": "Malfunction", "score": "6" },
+        { "track_num": 15, "title": "Dark Queen", "score": "10" },
+        { "track_num": 16, "title": "XO Tour Llif3", "score": "10" },
+        { "track_num": 17, "title": "Skir Skirr", "score": "7" },
+        { "track_num": 18, "title": "Loaded", "score": "9" },
+        { "track_num": 19, "title": "Diamonds All on My Wrist", "score": "8.25" },
+        { "track_num": 20, "title": "20 Min", "score": "10" }
+      ]
     }
   ]
 }
