@@ -1027,6 +1027,80 @@
         { "track_num": 19, "title": "Diamonds All on My Wrist", "score": "8.25" },
         { "track_num": 20, "title": "20 Min", "score": "10" }
       ]
+    },
+    {
+      "reviewer": "bennett",
+      "album_clean": "Rodeo",
+      "artist_clean": "Travis Scott",
+      "album_score": "8.75",
+      "avg_song_score": "7.9",
+      "genres": [
+        "trap"
+      ],
+      "media_links": {
+        "Apple Music": "https://geo.music.apple.com/us/album/rodeo-expanded-edition/1456176981",
+        "Spotify": "https://open.spotify.com/album/4PWBTB6NYSKQwfo79I3prg",
+        "Soundcloud": "https://soundcloud.com/travisscott-2/sets/rodeo-11"
+      },
+      "year": "2015",
+      "youtube_url": "https://www.youtube.com/watch?v=-w_PpBA1YLQ",
+      "video_date": "2026-12-08",
+      "cover_url": "https://cdn.sonemic.net/i/600/w/525201aa5c90b419467589c03b0d3a15/13682694/travis-scott-rodeo-Cover-Art.jpg",
+      "tracks": [
+        { "track_num": 1, "title": "Pornography", "score": "9" },
+        { "track_num": 2, "title": "Oh My Dis Side", "score": "8.5" },
+        { "track_num": 3, "title": "3500", "score": "9.25" },
+        { "track_num": 4, "title": "Wasted", "score": "8.5" },
+        { "track_num": 5, "title": "90210", "score": "10" },
+        { "track_num": 6, "title": "Pray 4 Love", "score": "6.5" },
+        { "track_num": 7, "title": "Nightcrawler", "score": "8.5" },
+        { "track_num": 8, "title": "Piss On Your Grave", "score": "3" },
+        { "track_num": 9, "title": "Antidote", "score": "9.5" },
+        { "track_num": 10, "title": "Impossible", "score": "N/A" },
+        { "track_num": 11, "title": "Maria I'm Drunk", "score": "9" },
+        { "track_num": 12, "title": "Flying High", "score": "6.25" },
+        { "track_num": 13, "title": "I Can Tell", "score": "8.25" },
+        { "track_num": 14, "title": "Apple Pie", "score": "7" },
+        { "track_num": 15, "title": "Ok Alright", "score": "8.75" },
+        { "track_num": 16, "title": "Never Catch Me", "score": "N/A" }
+      ]
+    },
+    {
+      "reviewer": "luke",
+      "album_clean": "Rodeo",
+      "artist_clean": "Travis Scott",
+      "album_score": "8.5",
+      "avg_song_score": "8.1",
+      "genres": [
+        "trap"
+      ],
+      "media_links": {
+        "Apple Music": "https://geo.music.apple.com/us/album/rodeo-expanded-edition/1456176981",
+        "Spotify": "https://open.spotify.com/album/4PWBTB6NYSKQwfo79I3prg",
+        "Soundcloud": "https://soundcloud.com/travisscott-2/sets/rodeo-11"
+      },
+      "year": "2015",
+      "youtube_url": "https://www.youtube.com/watch?v=-w_PpBA1YLQ",
+      "video_date": "2026-12-08",
+      "cover_url": "https://cdn.sonemic.net/i/600/w/525201aa5c90b419467589c03b0d3a15/13682694/travis-scott-rodeo-Cover-Art.jpg",
+      "tracks": [
+        { "track_num": 1, "title": "Pornography", "score": "8.5" },
+        { "track_num": 2, "title": "Oh My Dis Side", "score": "7.5" },
+        { "track_num": 3, "title": "3500", "score": "9.25" },
+        { "track_num": 4, "title": "Wasted", "score": "7.5" },
+        { "track_num": 5, "title": "90210", "score": "10" },
+        { "track_num": 6, "title": "Pray 4 Love", "score": "7" },
+        { "track_num": 7, "title": "Nightcrawler", "score": "10" },
+        { "track_num": 8, "title": "Piss On Your Grave", "score": "5" },
+        { "track_num": 9, "title": "Antidote", "score": "9.75" },
+        { "track_num": 10, "title": "Impossible", "score": "N/A" },
+        { "track_num": 11, "title": "Maria I'm Drunk", "score": "9" },
+        { "track_num": 12, "title": "Flying High", "score": "7.25" },
+        { "track_num": 13, "title": "I Can Tell", "score": "8.75" },
+        { "track_num": 14, "title": "Apple Pie", "score": "8.5" },
+        { "track_num": 15, "title": "Ok Alright", "score": "8" },
+        { "track_num": 16, "title": "Never Catch Me", "score": "7" }
+      ]
     }
   ]
 }
